@@ -1,0 +1,2 @@
+#!/bin/sh
+feh --no-fehbg --bg-center '/home/account/Pictures/Wallpapers/wallhaven-42o1pm.jpg'
